@@ -16,7 +16,6 @@
 改善性能，使用子程序可以只在一个地方优化代码，可以方便查出那些地方的代码运行效率低下。
 例如程序中有很多地方用到下面这个计算：
 *'''''原代码'''''
-<pre> 
 int num1,num2,num3,maxNum;
 scanf("%d%d%d",&num1,&num2,&num3);
 maxNum=num1;            
@@ -25,10 +24,8 @@ if(maxNum<num2)
 if(maxNum<num3)        
     maxNum=num3;
     printf("%d\n",maxNum); 
-<pre> 
 这个就是一个从三个数字中取得最大值的程序，但是，他原本可以更清楚些，所以我创建了一个子程序，并取了一个能看懂的名字：
 *'''''使用子程序代码'''''
-<pre> 
 getmaxNum（num1,num2,num3）｛
    int num1,num2,num3,maxNum;
    maxNum=num1;            
@@ -37,11 +34,8 @@ getmaxNum（num1,num2,num3）｛
    if(maxNum<num3)        
        maxNum=num3;
 ｝
-<pre> 
 在用这个子程序取代了之前代码之后，程序中的那几行代码就成了下面这样：
-<pre> 
-maxNum = getmaxNum（num1,num2,num3）；
-<pre> 
+maxNum = getmaxNum（num1,num2,num3）； 
 这行代码更具有可读性
 ====7.3-7.4（陶晓鸣）====
 ====7.5-7.7（董飞）====
