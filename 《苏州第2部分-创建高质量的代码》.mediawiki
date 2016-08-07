@@ -26,13 +26,14 @@
      printf("%d\n",maxNum); 
 这个就是一个从三个数字中取得最大值的程序，但是，他原本可以更清楚些，所以我创建了一个子程序，并取了一个能看懂的名字：
 *'''''使用子程序代码'''''
- getmaxNum（num1,num2,num3）｛
-    int num1,num2,num3,maxNum;
-    maxNum=num1;            
-    if(maxNum<num2)        
-        maxNum=num2;
-    if(maxNum<num3)        
-        maxNum=num3;
+ void getmaxNum（num1,num2,num3）｛
+     int num1,num2,num3,maxNum;
+     maxNum=num1;            
+     if(maxNum<num2)        
+          maxNum=num2;
+     if(maxNum<num3)        
+          maxNum=num3;
+     return maxNum;
  ｝
 在用这个子程序取代了之前代码之后，程序中的那几行代码就成了下面这样：
  maxNum = getmaxNum（num1,num2,num3）； 
